@@ -1,1 +1,1 @@
-## This is my first portfolio, made with only html and css ##
+### This is my first ever portfolio, made and designed from scratch with html and css after taking html and css course, link is attached in the about section ###
